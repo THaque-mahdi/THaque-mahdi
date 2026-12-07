@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tahmid Haque</h1>
-<h3 align="center">A Passionate Frontend Developer</h3>
+<h3 align="center">A Passionate Full-Stack Developer</h3>
 
 <p align="center"> 
   <a href="https://github.com/ryo-ma/github-profile-trophy">
